@@ -4,7 +4,7 @@
 **Assessment type:** Defensive Security Audit / Endpoint Security Assessment  
 **Platform:** Windows 10 Pro (64-bit)  
 **Assessment date:** 31 December 2026  
-**Device:** Dell Latitude E7450  
+**Device:** Dell Latitude ####  
 **Assessment status:** Initial reconnaissance and configuration assessment conducted; further verification and remediation pending.
 
 ---
@@ -57,7 +57,7 @@ However, several weaknesses and observations require further attention:
 | Attribute | Observed value |
 |---|---|
 | Manufacturer | Dell |
-| Model | Latitude E7450 |
+| Model | Latitude #### |
 | Operating system | Windows 10 Pro |
 | Windows version | 22H2 |
 | OS build | 19045 |
@@ -87,10 +87,10 @@ The initial reconnaissance established the device model, operating system, proce
 
 **Key observations:**
 
-- Dell Latitude E7450.
-- Windows 10 Pro, build 19045.
+- Dell Latitude ####.
+- Windows 10 Pro, build ####.
 - Fifth-generation Intel processor.
-- BIOS version A04, dated 2015.
+- BIOS version ###, dated 2015.
 - Approximately 8 GB RAM.
 
 **Security consideration:**
@@ -323,8 +323,8 @@ Get-LocalGroupMember -Group "Administrators"
 **Results:**
 
 ```text
-DESKTOP-B4N88GG\Administrator
-DESKTOP-B4N88GG\DELL
+DESKTOP-######\Administrator
+DESKTOP-######\DELL
 ```
 
 **Interpretation:**
@@ -471,9 +471,9 @@ The inventory identified applications across several categories.
 
 **Browsers:**
 
-- Google Chrome 160.0.8195.44
-- Microsoft Edge 159.0.4402.55
-- Mozilla Firefox 145.0
+- Google Chrome ###.#.####.##
+- Microsoft Edge ###.#.####.##
+- Mozilla Firefox ###.#
 
 **Productivity:**
 
